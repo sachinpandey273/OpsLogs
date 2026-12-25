@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env*
+!.env.example
+*.log
+.vscode/
+.idea/
+.DS_Store
+notes/
+*.private.*
+.data/
+client/demo-dist/
